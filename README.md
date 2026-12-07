@@ -30,5 +30,5 @@ real-world problems.
 ## Contact
 
 - GitHub: https://github.com/Nandan-BV
-- Email: your professional email
-- LinkedIn: your LinkedIn profile
+- Email: nandanbv6362@gmail.com
+- LinkedIn: www.linkedin.com/in/nandan-bv-a0088831b
