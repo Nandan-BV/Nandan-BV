@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**Nandan-BV/Nandan-BV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nandan BV 👋
 
-Here are some ideas to get you started:
+Information Science Engineering student interested in
+building reliable software applications and solving
+real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- Languages: Java, Python, C, JavaScript, SQL
+- Web: React.js, Node.js, Express.js
+- Databases: SQL, SQLite
+- Core Concepts: Data Structures, OOP, DBMS,
+  Operating Systems, Computer Networks
+- Tools: Git, GitHub, Linux
+
+## Featured Projects
+
+- Lost and Found Management System
+- AI-Based Disaster Response System
+- Self-Healing Codebase Refactoring Engine
+
+## Currently Learning
+
+- Java and Object-Oriented Programming
+- Spring Boot and REST APIs
+- SQL and Database Design
+- Software Testing and SDLC
+
+## Contact
+
+- GitHub: https://github.com/Nandan-BV
+- Email: your professional email
+- LinkedIn: your LinkedIn profile
